@@ -29,9 +29,22 @@
 		FD464C462EAF606E0084B59C /* LearningAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LearningAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FD3B75FB2EAFB809001BCEAB /* Exceptions for "LearningApp" folder in "LearningApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Untitled.swift,
+			);
+			target = FD464C2E2EAF606C0084B59C /* LearningApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FD464C312EAF606C0084B59C /* LearningApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FD3B75FB2EAFB809001BCEAB /* Exceptions for "LearningApp" folder in "LearningApp" target */,
+			);
 			path = LearningApp;
 			sourceTree = "<group>";
 		};
